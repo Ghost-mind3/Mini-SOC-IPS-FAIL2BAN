@@ -82,4 +82,4 @@ Fail2ban surveille les journaux système. Lorsqu'un comportement correspondant a
 
 ## 5. Capture de l'architecture
 
-![Architecture complète du Mini-SOC](screenshots/mini-soc-architecture.png)
+![Architecture complète du Mini-SOC](screenshot/mini-soc-architecture.png)
