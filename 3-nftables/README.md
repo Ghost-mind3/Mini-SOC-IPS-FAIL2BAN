@@ -114,5 +114,5 @@ sudo nft list chain inet filter forward
 
 La capture suivante présente les règles nftables utilisées pour transmettre le trafic réseau à Suricata via NFQUEUE.
 
-![Configuration nftables et intégration NFQUEUE](screenshots/nftables-config.png)
+![Configuration nftables et intégration NFQUEUE](screenshot/nftables-config.png)
 
