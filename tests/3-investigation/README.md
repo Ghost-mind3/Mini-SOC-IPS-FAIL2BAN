@@ -62,15 +62,21 @@ Cela signifie que le trafic associé à cet événement a été autorisé. La d�
 
 ![Investigation d'un événement dans EveBox](screenshot/event-investigation.png)
 
+
 ## 4. Bilan
 
 Cette investigation montre comment les informations disponibles dans EveBox peuvent être utilisées pour approfondir une alerte.
 
 L'examen de la source, de la destination, du User-Agent, de la requête HTTP et des alertes associées permet de mieux comprendre l'activité détectée.
 
-Cette démarche constitue une base pour déterminer les actions à prendre dans le cadre de la réponse aux incidents.
+Les informations recueillies durant cette étape serviront de base aux prochaines expériences consacrées à la réponse aux incidents :
+
+- Le blocage du trafic avec Suricata en mode IPS.
+- Le bannissement des adresses IP avec Fail2ban.
+
+Ces mécanismes seront testés séparément afin de vérifier leur fonctionnement et leur contribution à la réponse aux activités suspectes.
 
 ---
 
-[Étape suivante : Réponse aux incidents](../response/README.md)
+
 
